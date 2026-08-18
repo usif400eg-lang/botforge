@@ -1,0 +1,82 @@
+[
+  {
+    "category": "Moderation",
+    "icon": "shield",
+    "description": "Essential guild and chat enforcement tools with logging and permission guards.",
+    "items": [
+      { "id": "mod_ban", "name": "Ban Member", "desc": "Permanent or timed server ban with optional reason and message purge.", "platforms": ["discord", "telegram"] },
+      { "id": "mod_kick", "name": "Kick Member", "desc": "Eject member from guild/chat with audit log notification.", "platforms": ["discord", "telegram"] },
+      { "id": "mod_timeout", "name": "Timeout / Mute", "desc": "Restrict user speech/actions for a specified duration.", "platforms": ["discord", "telegram"] },
+      { "id": "mod_warn", "name": "Warn System", "desc": "Issue formal warnings with threshold auto-punishment rules.", "platforms": ["discord", "telegram"] },
+      { "id": "mod_warnings", "name": "Warnings History", "desc": "Query and inspect past violations issued to any user.", "platforms": ["discord", "telegram"] },
+      { "id": "mod_purge", "name": "Bulk Purge / Clear", "desc": "Delete batch messages (1-100) with optional user filtering.", "platforms": ["discord", "telegram"] },
+      { "id": "mod_automod", "name": "Auto Moderation", "desc": "Filter invite links, offensive keywords, and spam patterns.", "platforms": ["discord", "telegram"] }
+    ]
+  },
+  {
+    "category": "Management",
+    "icon": "sliders",
+    "description": "Automated server onboarding, role granting, and member lifecycle systems.",
+    "items": [
+      { "id": "mgmt_welcome", "name": "Welcome System", "desc": "Send greeting cards/embeds and direct messages to new members.", "platforms": ["discord", "telegram"] },
+      { "id": "mgmt_autorole", "name": "Auto Role", "desc": "Automatically assign starting roles when new members join.", "platforms": ["discord"] },
+      { "id": "mgmt_logging", "name": "Audit Logging", "desc": "Log message deletes, edits, member leaves, and mod actions.", "platforms": ["discord", "telegram"] },
+      { "id": "mgmt_roles", "name": "Role Management", "desc": "Self-assignable reaction/button roles and role utilities.", "platforms": ["discord"] },
+      { "id": "mgmt_nick", "name": "Nickname Manager", "desc": "Standardize or change user server nicknames with permissions.", "platforms": ["discord"] }
+    ]
+  },
+  {
+    "category": "Support",
+    "icon": "life-buoy",
+    "description": "Private support channels, ticket creation panels, transcripts, and routing.",
+    "items": [
+      { "id": "supp_tickets", "name": "Interactive Ticket Panels", "desc": "Create private channels via button clicks with staff mention.", "platforms": ["discord"] },
+      { "id": "supp_transcript", "name": "HTML/Text Transcripts", "desc": "Export complete conversation histories on ticket closure.", "platforms": ["discord"] },
+      { "id": "supp_logs", "name": "Ticket Audit Channel", "desc": "Send closure metadata, claim stats, and resolution summaries.", "platforms": ["discord"] },
+      { "id": "supp_faq", "name": "FAQ / Support Menus", "desc": "Interactive dropdown menu answering common questions.", "platforms": ["discord", "telegram"] }
+    ]
+  },
+  {
+    "category": "Community",
+    "icon": "users",
+    "description": "Engage members with interactive polls, giveaways, suggestions, and recognition.",
+    "items": [
+      { "id": "comm_polls", "name": "Interactive Polls", "desc": "Create multi-choice polls with live vote tallying.", "platforms": ["discord", "telegram"] },
+      { "id": "comm_giveaways", "name": "Giveaway System", "desc": "Schedule prize giveaways with randomized winner selection.", "platforms": ["discord"] },
+      { "id": "comm_suggestions", "name": "Suggestion Box", "desc": "Members submit feedback with upvote/downvote buttons.", "platforms": ["discord"] },
+      { "id": "comm_starboard", "name": "Starboard", "desc": "Pin highly reacted messages into a hall-of-fame channel.", "platforms": ["discord"] }
+    ]
+  },
+  {
+    "category": "Utility",
+    "icon": "tool",
+    "description": "Informational commands, latency diagnostics, and identity lookups.",
+    "items": [
+      { "id": "util_ping", "name": "Ping & Latency", "desc": "Display gateway websocket heartbeat and roundtrip response latency.", "platforms": ["discord", "telegram"] },
+      { "id": "util_userinfo", "name": "User Info", "desc": "Display account creation date, roles, permissions, and badges.", "platforms": ["discord", "telegram"] },
+      { "id": "util_serverinfo", "name": "Server / Chat Info", "desc": "Overview of member counts, channels, boost tier, and owner.", "platforms": ["discord", "telegram"] },
+      { "id": "util_avatar", "name": "Avatar Display", "desc": "Show high-resolution user avatar image and direct URL.", "platforms": ["discord", "telegram"] },
+      { "id": "util_botinfo", "name": "Bot Diagnostics", "desc": "Show memory usage, uptime, node/python runtime, and cluster stats.", "platforms": ["discord", "telegram"] }
+    ]
+  },
+  {
+    "category": "Fun",
+    "icon": "smile",
+    "description": "Casual mini-games, randomized answers, and community entertainment.",
+    "items": [
+      { "id": "fun_8ball", "name": "Magic 8-Ball", "desc": "Mystical answers to user fortune and decision questions.", "platforms": ["discord", "telegram"] },
+      { "id": "fun_meme", "name": "Meme Generator/Fetch", "desc": "Retrieve trending community memes and humor content.", "platforms": ["discord", "telegram"] },
+      { "id": "fun_random", "name": "Random Roll & Coin", "desc": "Roll dice (e.g. d20), coin flips, and number pickers.", "platforms": ["discord", "telegram"] }
+    ]
+  },
+  {
+    "category": "Minecraft",
+    "icon": "box",
+    "description": "Query Java/Bedrock servers, lookup player UUIDs/skins, and display live player status.",
+    "items": [
+      { "id": "mc_status", "name": "Server Status Monitor", "desc": "Query server online status, MOTD, player count, and latency.", "platforms": ["discord"] },
+      { "id": "mc_player", "name": "Player Skin & UUID", "desc": "Lookup Minecraft user UUID, skin render, and name history.", "platforms": ["discord"] },
+      { "id": "mc_stats", "name": "Server Player Statistics", "desc": "Track peak player counts and uptime history chart.", "platforms": ["discord"] }
+    ]
+  }
+]

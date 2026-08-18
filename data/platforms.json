@@ -1,0 +1,35 @@
+[
+  {
+    "id": "discord",
+    "name": "Discord",
+    "icon": "discord",
+    "badge": "Popular",
+    "description": "Build high-performance Discord bots supporting slash commands, interaction components, embed messages, auto-moderation, and voice systems.",
+    "version": "API v10",
+    "color": "#5865F2",
+    "languages": ["javascript", "typescript", "python"],
+    "supportedFeatures": [
+      "slash_commands", "message_commands", "embeds", "buttons", "select_menus", "modals",
+      "moderation", "tickets", "logging", "welcome", "autorole", "leveling", "music",
+      "giveaways", "polls", "starboard", "minecraft", "economy", "utilities"
+    ],
+    "defaultLanguage": "javascript",
+    "defaultFramework": "discordjs"
+  },
+  {
+    "id": "telegram",
+    "name": "Telegram",
+    "icon": "telegram",
+    "badge": "Fast Setup",
+    "description": "Create automated Telegram bots with inline keyboards, interactive handlers, webhook/polling workers, group management, and payment integrations.",
+    "version": "Bot API 7.0+",
+    "color": "#229ED9",
+    "languages": ["python", "javascript"],
+    "supportedFeatures": [
+      "commands", "inline_keyboards", "custom_keyboards", "callback_queries", "group_admin",
+      "welcome", "logging", "moderation", "broadcast", "channel_guard", "utilities"
+    ],
+    "defaultLanguage": "python",
+    "defaultFramework": "aiogram"
+  }
+]

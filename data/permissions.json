@@ -1,0 +1,28 @@
+{
+  "discord": [
+    { "name": "Administrator", "flag": "Administrator", "bit": "8", "desc": "Bypasses all channel-specific permissions.", "level": "danger" },
+    { "name": "Manage Server", "flag": "ManageGuild", "bit": "32", "desc": "Allows changing server name, region, and settings.", "level": "high" },
+    { "name": "Manage Roles", "flag": "ManageRoles", "bit": "268435456", "desc": "Allows creating and editing roles lower than bot.", "level": "high" },
+    { "name": "Manage Channels", "flag": "ManageChannels", "bit": "16", "desc": "Allows creating, editing, and deleting channels.", "level": "high" },
+    { "name": "Kick Members", "flag": "KickMembers", "bit": "2", "desc": "Allows kicking members below bot's top role.", "level": "medium" },
+    { "name": "Ban Members", "flag": "BanMembers", "bit": "4", "desc": "Allows banning members from the server.", "level": "danger" },
+    { "name": "Moderate Members (Timeout)", "flag": "ModerateMembers", "bit": "1099511627776", "desc": "Allows applying timeouts to restrict user speech.", "level": "medium" },
+    { "name": "Manage Messages", "flag": "ManageMessages", "bit": "8192", "desc": "Allows deleting and pinning messages.", "level": "medium" },
+    { "name": "View Audit Log", "flag": "ViewAuditLog", "bit": "128", "desc": "Allows viewing server administrative action log.", "level": "low" },
+    { "name": "Send Messages", "flag": "SendMessages", "bit": "2048", "desc": "Allows sending text in channels.", "level": "safe" },
+    { "name": "Embed Links", "flag": "EmbedLinks", "bit": "16384", "desc": "Allows rich embeds to display.", "level": "safe" },
+    { "name": "Attach Files", "flag": "AttachFiles", "bit": "32768", "desc": "Allows uploading files and images.", "level": "safe" },
+    { "name": "Use Slash Commands", "flag": "UseApplicationCommands", "bit": "2147483648", "desc": "Allows invoking slash commands.", "level": "safe" },
+    { "name": "Mention @everyone", "flag": "MentionEveryone", "bit": "131072", "desc": "Allows pinging everyone or here.", "level": "high" }
+  ],
+  "telegram": [
+    { "name": "Admin Only", "flag": "admin_only", "desc": "Restrict command invocation strictly to group administrators." },
+    { "name": "Owner Only", "flag": "owner_only", "desc": "Restrict command strictly to the bot primary master user ID." },
+    { "name": "Group Only", "flag": "group_only", "desc": "Command can only be run in supergroups and channels." },
+    { "name": "Private DM Only", "flag": "private_only", "desc": "Command can only be run in 1-on-1 direct messages." },
+    { "name": "Can Delete Messages", "flag": "can_delete_messages", "desc": "Bot requires permission to delete other member messages." },
+    { "name": "Can Restrict Members", "flag": "can_restrict_members", "desc": "Bot requires permission to mute or kick users." },
+    { "name": "Can Pin Messages", "flag": "can_pin_messages", "desc": "Bot requires permission to pin announcements." },
+    { "name": "Can Invite Users", "flag": "can_invite_users", "desc": "Bot requires permission to generate invite links." }
+  ]
+}

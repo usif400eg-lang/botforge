@@ -1,0 +1,65 @@
+[
+  {
+    "id": "discordjs",
+    "name": "discord.js v14",
+    "platform": "discord",
+    "language": "javascript",
+    "badge": "Industry Standard",
+    "description": "The official community Node.js library for Discord API v10 with full Gateway and Slash Command support.",
+    "version": "^14.15.3",
+    "installCmd": "npm install discord.js dotenv",
+    "devInstallCmd": "npm install --save-dev nodemon",
+    "entryFile": "src/index.js",
+    "docsUrl": "https://discord.js.org/"
+  },
+  {
+    "id": "discordjs-ts",
+    "name": "discord.js (TypeScript)",
+    "platform": "discord",
+    "language": "typescript",
+    "badge": "Type Safe",
+    "description": "Type-safe modern Discord bot architecture with TypeScript, ts-node, and automated slash command loaders.",
+    "version": "^14.15.3",
+    "installCmd": "npm install discord.js dotenv",
+    "devInstallCmd": "npm install --save-dev typescript @types/node ts-node nodemon",
+    "entryFile": "src/index.ts",
+    "docsUrl": "https://discord.js.org/"
+  },
+  {
+    "id": "disnake",
+    "name": "Disnake (Python)",
+    "platform": "discord",
+    "language": "python",
+    "badge": "Async Python",
+    "description": "Modern Python 3.10+ async Discord API wrapper with full Application Commands (Slash, User, Message) and UI components.",
+    "version": "disnake>=2.9.2",
+    "installCmd": "pip install disnake python-dotenv",
+    "entryFile": "main.py",
+    "docsUrl": "https://docs.disnake.dev/"
+  },
+  {
+    "id": "aiogram",
+    "name": "aiogram 3.x",
+    "platform": "telegram",
+    "language": "python",
+    "badge": "Recommended",
+    "description": "Fully asynchronous framework for Telegram Bot API written in Python with asyncio, routers, and filters.",
+    "version": "aiogram>=3.4.1",
+    "installCmd": "pip install aiogram python-dotenv pydantic",
+    "entryFile": "bot.py",
+    "docsUrl": "https://docs.aiogram.dev/"
+  },
+  {
+    "id": "telegraf",
+    "name": "Telegraf v4",
+    "platform": "telegram",
+    "language": "javascript",
+    "badge": "Modern Node.js",
+    "description": "Modern Telegram bot framework for Node.js with composable middleware, scenes, and wizard dialogs.",
+    "version": "telegraf>=4.16.3",
+    "installCmd": "npm install telegraf dotenv",
+    "devInstallCmd": "npm install --save-dev nodemon",
+    "entryFile": "src/index.js",
+    "docsUrl": "https://telegraf.js.org/"
+  }
+]

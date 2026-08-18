@@ -1,0 +1,1378 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BotForge — Discord & Telegram Bot Developer Toolkit</title>
+  <meta name="description" content="Design bot projects, configure features, build commands and generate clean developer templates with BotForge.">
+  <meta name="keywords" content="discord bot, telegram bot, bot generator, discord.js, aiogram, bot development, developer tools">
+  
+  <!-- Open Graph / Meta -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="BotForge — Discord & Telegram Bot Developer Toolkit">
+  <meta property="og:description" content="Design. Configure. Generate. Ship. Visual toolkit for designing Discord and Telegram bot projects.">
+  <meta property="og:image" content="assets/logo.svg">
+  <meta name="theme-color" content="#090d16">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       HEADER & NAVIGATION
+       ========================================== -->
+  <header class="app-header">
+    <div class="container header-inner">
+      <a href="#dashboard" class="logo-link">
+        <img src="assets/logo.svg" alt="BotForge Logo" class="logo-img">
+        <span class="logo-text">BOTFORGE</span>
+        <span class="logo-badge">DEV TOOLKIT</span>
+      </a>
+
+      <!-- Desktop & Mobile Navigation Links -->
+      <nav>
+        <ul class="nav-menu" id="nav-menu">
+          <li class="nav-item"><a href="#dashboard" class="nav-link">Dashboard</a></li>
+          <li class="nav-item"><a href="#ai" class="nav-link" style="color:var(--accent-violet); font-weight:700;">✨ AI Forge</a></li>
+          <li class="nav-item"><a href="#builder" class="nav-link">Project Builder</a></li>
+          <li class="nav-item"><a href="#commands" class="nav-link">Commands</a></li>
+          <li class="nav-item"><a href="#components" class="nav-link">Components</a></li>
+          <li class="nav-item"><a href="#systems" class="nav-link">Systems</a></li>
+          <li class="nav-item"><a href="#templates" class="nav-link">Templates</a></li>
+          <li class="nav-item"><a href="#tools" class="nav-link">Tools</a></li>
+          <li class="nav-item"><a href="#docs" class="nav-link">Docs</a></li>
+        </ul>
+      </nav>
+
+      <!-- Action Items on Right -->
+      <div class="header-actions">
+        <button class="btn btn-outline btn-sm" id="btn-ai-settings" title="AI Settings & Token" style="border-color: rgba(168, 85, 247, 0.4); color: var(--accent-violet);">
+          <span>🤖</span>
+          <span id="ai-status-badge" class="badge badge-emerald" style="font-size:0.65rem; padding:0.1rem 0.4rem;">AI متصل</span>
+        </button>
+
+        <button class="search-trigger" id="search-trigger-btn" title="Search Everything">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <span>Search</span>
+          <span class="kbd-shortcut">Ctrl K</span>
+        </button>
+
+        <button class="btn btn-ghost btn-sm" id="theme-toggle-btn" title="Toggle Theme">☀️</button>
+        
+        <a href="https://github.com" target="_blank" rel="noreferrer" class="btn btn-outline btn-sm" title="View on GitHub">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+        </a>
+
+        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================
+       MAIN CONTENT CONTAINER
+       ========================================== -->
+  <main class="main-content">
+    
+    <!-- 1. DASHBOARD VIEW -->
+    <section id="view-dashboard" class="view-section">
+      <div class="container">
+        <!-- Hero Banner -->
+        <div class="hero-section">
+          <div class="hero-grid">
+            <div>
+              <span class="hero-badge">
+                <span style="display:inline-block; width:8px; height:8px; border-radius:50%; background:var(--accent-emerald);"></span>
+                Visual Bot Architecture & Code Generator
+              </span>
+              <h1 class="hero-title">
+                Forge Your Next <span class="gradient-text">Bot Project.</span>
+              </h1>
+              <p class="hero-subtitle">
+                Design bot architecture, configure permissions and features, visually craft interactive embeds, and generate clean, production-grade code starters in seconds.
+              </p>
+              <div class="hero-actions">
+                <a href="#builder" class="btn btn-primary btn-lg">
+                  ⚡ Start Building
+                </a>
+                <a href="#templates" class="btn btn-secondary btn-lg">
+                  Explore Templates
+                </a>
+              </div>
+              <div class="hero-stats-row">
+                <div class="hero-stat-item">
+                  <h4>Discord & Telegram</h4>
+                  <p>Platforms Supported</p>
+                </div>
+                <div class="hero-stat-item">
+                  <h4>Node.js / TS / Python</h4>
+                  <p>Languages & Runtimes</p>
+                </div>
+                <div class="hero-stat-item">
+                  <h4>100% Client-Side</h4>
+                  <p>Zero Server Data Upload</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Terminal Simulator Window -->
+            <div class="terminal-card">
+              <div class="terminal-header">
+                <div class="terminal-dots">
+                  <span class="terminal-dot dot-red"></span>
+                  <span class="terminal-dot dot-yellow"></span>
+                  <span class="terminal-dot dot-green"></span>
+                </div>
+                <span class="terminal-title">bash — botforge-cli</span>
+                <span></span>
+              </div>
+              <div class="terminal-body" id="hero-terminal-body">
+                <!-- Terminal animated lines inserted via JS -->
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Metric Statistics Bar -->
+        <div class="stats-grid">
+          <div class="card stat-card">
+            <div class="stat-icon-wrap">📁</div>
+            <div>
+              <div class="stat-value" id="stat-projects-count">01</div>
+              <div class="stat-label">Saved Projects</div>
+            </div>
+          </div>
+          <div class="card stat-card">
+            <div class="stat-icon-wrap stat-icon-purple">⚡</div>
+            <div>
+              <div class="stat-value" id="stat-templates-count">08</div>
+              <div class="stat-label">Starter Templates</div>
+            </div>
+          </div>
+          <div class="card stat-card">
+            <div class="stat-icon-wrap stat-icon-emerald">🛡️</div>
+            <div>
+              <div class="stat-value">25+</div>
+              <div class="stat-label">Configurable Features</div>
+            </div>
+          </div>
+          <div class="card stat-card">
+            <div class="stat-icon-wrap stat-icon-amber">💾</div>
+            <div>
+              <div class="stat-value">4 Types</div>
+              <div class="stat-label">Database Schemas</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dashboard Split Section -->
+        <div class="dashboard-sections-grid">
+          <div>
+            <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 1rem;">
+              <h2>Recent Projects</h2>
+              <div style="display:flex; gap:0.5rem;">
+                <a href="#builder" class="btn btn-primary btn-sm">+ New Project</a>
+                <button class="btn btn-secondary btn-sm" id="btn-dashboard-import">Import Config</button>
+              </div>
+            </div>
+            <div id="dashboard-recent-projects">
+              <!-- Rendered via JS -->
+            </div>
+          </div>
+
+          <div>
+            <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 1rem;">
+              <h2>Quick Actions</h2>
+            </div>
+            <div class="card" style="display: flex; flex-direction: column; gap: 0.75rem;">
+              <a href="#ai" class="btn btn-primary" style="justify-content: flex-start; background: linear-gradient(135deg, #818cf8 0%, #c084fc 100%);">
+                <span>✨</span> AI Bot Architect & Assistant
+              </a>
+              <a href="#commands" class="btn btn-secondary" style="justify-content: flex-start;">
+                <span>⚡</span> Slash Command Builder
+              </a>
+              <a href="#components" class="btn btn-secondary" style="justify-content: flex-start;">
+                <span>🎨</span> Visual Embed Message Designer
+              </a>
+              <a href="#systems" class="btn btn-secondary" style="justify-content: flex-start;">
+                <span>🛡️</span> Moderation & Ticket Systems
+              </a>
+              <a href="#tools" class="btn btn-secondary" style="justify-content: flex-start;">
+                <span>🔑</span> Permission Bitfield Calculator
+              </a>
+              <a href="#templates" class="btn btn-secondary" style="justify-content: flex-start;">
+                <span>📦</span> 1-Click Template Library
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1.5 AI FORGE ARCHITECT VIEW -->
+    <section id="view-ai" class="view-section">
+      <div class="container">
+        <div class="page-header">
+          <div>
+            <h1 class="page-title">
+              <span class="page-title-icon" style="color:var(--accent-violet); border-color:rgba(168,85,247,0.4); background:rgba(168,85,247,0.15);">✨</span>
+              AI Bot Forge & Code Assistant
+            </h1>
+            <p class="page-desc">توليد هياكل البوتات الكاملة، كتابة أوامر مخصصة، وإصلاح الأكواد فورياً باستخدام الذكاء الاصطناعي.</p>
+          </div>
+          <div style="display:flex; gap:0.5rem;">
+            <button class="btn btn-secondary btn-sm" onclick="document.getElementById('btn-ai-settings').click()">⚙️ إعدادات الذكاء الاصطناعي</button>
+          </div>
+        </div>
+
+        <div class="sub-tabs-bar">
+          <button class="sub-tab-btn active" data-tab-target="tab-ai-bot">🤖 مصمم البوتات بالذكاء الاصطناعي (Prompt to Bot)</button>
+          <button class="sub-tab-btn" data-tab-target="tab-ai-cmd">⚡ مولد الأوامر المخصصة (AI Command Generator)</button>
+          <button class="sub-tab-btn" data-tab-target="tab-ai-fix">🔧 مصحح ومحدث الأكواد (AI Code Debugger)</button>
+        </div>
+
+        <!-- 1. Prompt to Bot -->
+        <div id="tab-ai-bot" class="sub-tab-content">
+          <div class="tool-workspace-grid">
+            <div class="card">
+              <h3>اكتب فكرة البوت المطلوبة</h3>
+              <p style="font-size:0.85rem; color:var(--text-secondary); margin-top:0.25rem; margin-bottom:1rem;">
+                صف فكرة البوت باللغة العربية أو الإنجليزية وسيقوم الذكاء الاصطناعي باختيار المنصة، اللغة، المكتبة، قواعد البيانات، والمميزات المتوافقة تلقائياً.
+              </p>
+
+              <div class="form-group">
+                <textarea id="ai-bot-prompt-input" class="form-textarea" rows="5" placeholder="مثال: أريد بوت تذاكر دعم فني متقدم لديسكورد بلغة Node.js وقاعدة بيانات SQLite مع أزرار تفاعلية وتصدير نصوص المحادثات وسجل إشراف..."></textarea>
+              </div>
+
+              <div style="display:flex; gap:0.5rem; flex-wrap:wrap; margin-bottom:1.25rem;">
+                <button type="button" class="btn btn-ghost btn-sm" onclick="document.getElementById('ai-bot-prompt-input').value='بوت إدارة مجتمعات ديسكورد مع نظام ترحيب تفاعلي، إعطاء رتب تلقائية، وتصويت واستطلاعات'">💡 بوت مجتمعات</button>
+                <button type="button" class="btn btn-ghost btn-sm" onclick="document.getElementById('ai-bot-prompt-input').value='بوت حماية وإشراف كامل لديسكورد بلغة بايثون مع عقوبات تلقائية عند تجاوز 3 تحذيرات وسجل إشراف'">💡 بوت إشراف بايثون</button>
+                <button type="button" class="btn btn-ghost btn-sm" onclick="document.getElementById('ai-bot-prompt-input').value='بوت تلغرام لإدارة المجموعات بلغة بايثون aiogram مع فحص الروابط والسبام والترحيب بالأعضاء الجدد'">💡 بوت تلغرام aiogram</button>
+              </div>
+
+              <button class="btn btn-primary" id="btn-ai-generate-bot" style="width:100%;">
+                <span>✨</span> توليد هيكل البوت بالذكاء الاصطناعي
+              </button>
+            </div>
+
+            <!-- Output preview -->
+            <div class="card">
+              <h3>نتيجة التحليل والتصميم</h3>
+              <div id="ai-bot-response" style="margin-top:1rem; display:none;">
+                <!-- Injected via JS -->
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. AI Command Generator -->
+        <div id="tab-ai-cmd" class="sub-tab-content" style="display:none;">
+          <div class="tool-workspace-grid">
+            <div class="card">
+              <h3>توليد كود أمر بالذكاء الاصطناعي</h3>
+              
+              <div class="form-group" style="margin-top:1rem;">
+                <label class="form-label">المنصة والمكتبة المستهدفة</label>
+                <select id="ai-cmd-lang-select" class="form-select">
+                  <option value="Discord.js v14 (JavaScript)">Discord.js v14 (JavaScript)</option>
+                  <option value="Discord.js (TypeScript)">Discord.js (TypeScript)</option>
+                  <option value="Disnake (Python)">Disnake (Python)</option>
+                  <option value="aiogram 3.x (Python)">Telegram - aiogram 3.x (Python)</option>
+                  <option value="Telegraf (Node.js)">Telegram - Telegraf (Node.js)</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">وصف وظيفة الأمر</label>
+                <textarea id="ai-cmd-prompt-input" class="form-textarea" rows="4" placeholder="مثال: أمر /giveaway لعمل سحب عشوائي بين المتفاعلين وتحديد الفائز مع وقت محدد وإيمبد تفاعلي..."></textarea>
+              </div>
+
+              <button class="btn btn-primary" id="btn-ai-generate-cmd" style="width:100%;">
+                <span>⚡</span> توليد كود الأمر الآن
+              </button>
+            </div>
+
+            <div class="card">
+              <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.75rem;">
+                <h3>الكود المولد</h3>
+                <button class="btn btn-secondary btn-sm" id="btn-copy-ai-cmd">نسخ الكود</button>
+              </div>
+              <div id="ai-cmd-result-box" style="background:#090e17; border:1px solid var(--border-card); border-radius:var(--radius-md); padding:1rem; overflow-x:auto; max-height:450px;">
+                <pre class="editor-pre"><code id="ai-cmd-response-code"></code></pre>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. AI Code Fixer -->
+        <div id="tab-ai-fix" class="sub-tab-content" style="display:none;">
+          <div class="tool-workspace-grid">
+            <div class="card">
+              <h3>فحص وإصلاح وتحديث الأكواد</h3>
+              
+              <div class="form-group" style="margin-top:1rem;">
+                <label class="form-label">الصق كود البوت هنا</label>
+                <textarea id="ai-fix-input" class="form-textarea" rows="6" placeholder="// الصق الكود الذي به خطأ أو تريد تحديثه إلى discord.js v14 أو aiogram 3..."></textarea>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">رسالة الخطأ من Terminal (اختياري)</label>
+                <input type="text" id="ai-fix-error-input" class="form-input" placeholder="TypeError: Cannot read properties of undefined... / DeprecationWarning">
+              </div>
+
+              <button class="btn btn-primary" id="btn-ai-fix-code" style="width:100%;">
+                <span>🔧</span> فحص وإصلاح الكود بالذكاء الاصطناعي
+              </button>
+            </div>
+
+            <div class="card">
+              <h3>الكود المصحح والشرح</h3>
+              <div id="ai-fix-output" style="margin-top:1rem; display:none;"></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 2. PROJECT BUILDER VIEW (8 STEPS) -->
+    <section id="view-builder" class="view-section">
+      <div class="container">
+        <div class="page-header">
+          <div>
+            <h1 class="page-title">
+              <span class="page-title-icon">⚡</span>
+              Project Builder
+            </h1>
+            <p class="page-desc">Design your bot architecture in 8 guided steps and generate clean starter code.</p>
+          </div>
+          <div style="display: flex; gap: 0.5rem;">
+            <button class="btn btn-outline btn-sm" id="btn-save-project">💾 Save Project</button>
+            <button class="btn btn-secondary btn-sm" id="btn-export-json">Export Config</button>
+          </div>
+        </div>
+
+        <div class="builder-wizard-container">
+          <!-- Wizard Steps Nav -->
+          <div class="wizard-steps-nav">
+            <div class="wizard-step-item active" data-step="1">
+              <span class="step-number">1</span>
+              <span>Target Platform</span>
+            </div>
+            <div class="wizard-step-item" data-step="2">
+              <span class="step-number">2</span>
+              <span>Language</span>
+            </div>
+            <div class="wizard-step-item" data-step="3">
+              <span class="step-number">3</span>
+              <span>Framework</span>
+            </div>
+            <div class="wizard-step-item" data-step="4">
+              <span class="step-number">4</span>
+              <span>Project Details</span>
+            </div>
+            <div class="wizard-step-item" data-step="5">
+              <span class="step-number">5</span>
+              <span>Bot Features</span>
+            </div>
+            <div class="wizard-step-item" data-step="6">
+              <span class="step-number">6</span>
+              <span>Database</span>
+            </div>
+            <div class="wizard-step-item" data-step="7">
+              <span class="step-number">7</span>
+              <span>Structure Preview</span>
+            </div>
+            <div class="wizard-step-item" data-step="8">
+              <span class="step-number">8</span>
+              <span>Generated Code</span>
+            </div>
+          </div>
+
+          <!-- Wizard Step Contents -->
+          <div class="wizard-content-pane">
+            
+            <!-- Step 1: Platform -->
+            <div class="card wizard-card-step active" id="step-card-1">
+              <h3>Step 1: Choose Target Platform</h3>
+              <p style="margin-bottom: 1.25rem;">Select the messaging platform your bot is being developed for.</p>
+              
+              <div class="selection-grid">
+                <div class="select-card platform-select-card selected" data-platform="discord">
+                  <div class="select-card-header">
+                    <span class="badge badge-discord">Discord</span>
+                    <span style="font-size: 1.5rem;">🎮</span>
+                  </div>
+                  <div class="select-card-title">Discord Bot</div>
+                  <div class="select-card-desc">Slash commands, interaction buttons, embeds, guild events, and auto-moderation.</div>
+                </div>
+
+                <div class="select-card platform-select-card" data-platform="telegram">
+                  <div class="select-card-header">
+                    <span class="badge badge-telegram">Telegram</span>
+                    <span style="font-size: 1.5rem;">✈️</span>
+                  </div>
+                  <div class="select-card-title">Telegram Bot</div>
+                  <div class="select-card-desc">Inline keyboards, group management, callback queries, and automation handlers.</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 2: Language -->
+            <div class="card wizard-card-step" id="step-card-2">
+              <h3>Step 2: Select Programming Language</h3>
+              <p style="margin-bottom: 1.25rem;">Pick your preferred runtime and programming language.</p>
+              
+              <div class="selection-grid">
+                <div class="select-card lang-select-card selected" data-language="javascript">
+                  <div class="select-card-header">
+                    <span class="badge badge-primary">Node.js</span>
+                    <span style="font-size: 1.5rem; color:#f7df1e;">JS</span>
+                  </div>
+                  <div class="select-card-title">JavaScript (Node.js)</div>
+                  <div class="select-card-desc">Fast, widely supported, and easy to run with npm packages.</div>
+                </div>
+
+                <div class="select-card lang-select-card" data-language="typescript">
+                  <div class="select-card-header">
+                    <span class="badge badge-purple">TypeScript</span>
+                    <span style="font-size: 1.5rem; color:#3178c6;">TS</span>
+                  </div>
+                  <div class="select-card-title">TypeScript</div>
+                  <div class="select-card-desc">Type-safety, autocomplete, and scalable enterprise architecture.</div>
+                </div>
+
+                <div class="select-card lang-select-card" data-language="python">
+                  <div class="select-card-header">
+                    <span class="badge badge-emerald">Python</span>
+                    <span style="font-size: 1.5rem; color:#38bdf8;">PY</span>
+                  </div>
+                  <div class="select-card-title">Python (AsyncIO)</div>
+                  <div class="select-card-desc">Clean async syntax, rich standard library, and fast development.</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 3: Framework -->
+            <div class="card wizard-card-step" id="step-card-3">
+              <h3>Step 3: Select Compatible Framework</h3>
+              <p style="margin-bottom: 1.25rem;">Choose the framework that powers your bot application.</p>
+              
+              <div class="selection-grid">
+                <div class="select-card fw-select-card selected" data-framework="discordjs" data-platform="discord" data-language="javascript">
+                  <div class="select-card-header">
+                    <span class="badge badge-discord">discord.js v14</span>
+                  </div>
+                  <div class="select-card-title">discord.js</div>
+                  <div class="select-card-desc">The official standard Node.js library for Discord API v10 with gateway handlers.</div>
+                </div>
+
+                <div class="select-card fw-select-card" data-framework="discordjs-ts" data-platform="discord" data-language="typescript" style="display:none;">
+                  <div class="select-card-header">
+                    <span class="badge badge-purple">TypeScript DJS</span>
+                  </div>
+                  <div class="select-card-title">discord.js (TypeScript)</div>
+                  <div class="select-card-desc">Type-safe discord.js bot with ts-node and strict typings.</div>
+                </div>
+
+                <div class="select-card fw-select-card" data-framework="disnake" data-platform="discord" data-language="python" style="display:none;">
+                  <div class="select-card-header">
+                    <span class="badge badge-emerald">Disnake</span>
+                  </div>
+                  <div class="select-card-title">Disnake (Python)</div>
+                  <div class="select-card-desc">Modern Python 3.10+ async Discord API wrapper with slash command cogs.</div>
+                </div>
+
+                <div class="select-card fw-select-card" data-framework="aiogram" data-platform="telegram" data-language="python" style="display:none;">
+                  <div class="select-card-header">
+                    <span class="badge badge-telegram">aiogram 3.x</span>
+                  </div>
+                  <div class="select-card-title">aiogram 3.x</div>
+                  <div class="select-card-desc">Fully asynchronous Telegram Bot API framework with routers and filters.</div>
+                </div>
+
+                <div class="select-card fw-select-card" data-framework="telegraf" data-platform="telegram" data-language="javascript" style="display:none;">
+                  <div class="select-card-header">
+                    <span class="badge badge-telegram">Telegraf v4</span>
+                  </div>
+                  <div class="select-card-title">Telegraf (Node.js)</div>
+                  <div class="select-card-desc">Modern Telegram bot middleware engine for Node.js.</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 4: Project Details -->
+            <div class="card wizard-card-step" id="step-card-4">
+              <h3>Step 4: Project Details & Configuration</h3>
+              <p style="margin-bottom: 1.25rem;">Define naming and basic bot settings.</p>
+
+              <div class="form-group">
+                <label class="form-label">Project Name</label>
+                <input type="text" id="wizard-proj-name" class="form-input" value="Aegis Sentinel" placeholder="e.g. SentinelBot">
+                <div class="form-hint">Used for folder names, package.json, and documentation titles.</div>
+              </div>
+
+              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                <div class="form-group">
+                  <label class="form-label">Default Command Prefix (Legacy/Fallback)</label>
+                  <input type="text" id="wizard-proj-prefix" class="form-input" value="!" placeholder="!">
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Bot Version</label>
+                  <input type="text" class="form-input" value="1.0.0" readonly style="opacity: 0.7;">
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 5: Features -->
+            <div class="card wizard-card-step" id="step-card-5">
+              <h3>Step 5: Select Bot Features & Modules</h3>
+              <p style="margin-bottom: 1.25rem;">Choose the features to include in your generated bot starter code.</p>
+              
+              <div id="wizard-features-container">
+                <!-- Injected via JS -->
+              </div>
+            </div>
+
+            <!-- Step 6: Database -->
+            <div class="card wizard-card-step" id="step-card-6">
+              <h3>Step 6: Database & Storage Engine</h3>
+              <p style="margin-bottom: 1.25rem;">Select how your bot will store user warnings, guild configs, and settings.</p>
+              
+              <div class="selection-grid">
+                <div class="select-card db-choice-card selected" data-db="sqlite">
+                  <div class="select-card-header">
+                    <span class="badge badge-emerald">SQLite</span>
+                    <span style="font-size: 1.4rem;">🗃️</span>
+                  </div>
+                  <div class="select-card-title">SQLite (better-sqlite3)</div>
+                  <div class="select-card-desc">Zero-config, fast, serverless, single file database. Ideal for single-server bots.</div>
+                </div>
+
+                <div class="select-card db-choice-card" data-db="postgres">
+                  <div class="select-card-header">
+                    <span class="badge badge-primary">PostgreSQL</span>
+                    <span style="font-size: 1.4rem;">🐘</span>
+                  </div>
+                  <div class="select-card-title">PostgreSQL</div>
+                  <div class="select-card-desc">Production SQL database with connection pooling and high throughput.</div>
+                </div>
+
+                <div class="select-card db-choice-card" data-db="mongodb">
+                  <div class="select-card-header">
+                    <span class="badge badge-purple">MongoDB</span>
+                    <span style="font-size: 1.4rem;">🍃</span>
+                  </div>
+                  <div class="select-card-title">MongoDB (Mongoose)</div>
+                  <div class="select-card-desc">Flexible document store with dynamic schemas.</div>
+                </div>
+
+                <div class="select-card db-choice-card" data-db="json">
+                  <div class="select-card-header">
+                    <span class="badge badge-amber">JSON</span>
+                    <span style="font-size: 1.4rem;">📄</span>
+                  </div>
+                  <div class="select-card-title">Flat JSON File</div>
+                  <div class="select-card-desc">Minimalist JSON key-value store with zero extra dependencies.</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 7: Structure Preview -->
+            <div class="card wizard-card-step" id="step-card-7">
+              <h3>Step 7: Generated Project Structure Preview</h3>
+              <p style="margin-bottom: 1.25rem;">Review the file architecture before synthesizing the final source code.</p>
+
+              <div id="wizard-structure-preview" style="background: var(--bg-input); border: 1px solid var(--border-card); border-radius: var(--radius-md); padding: 1.5rem;">
+                <!-- Injected via JS -->
+              </div>
+            </div>
+
+            <!-- Step 8: Generated Code Explorer -->
+            <div class="card wizard-card-step" id="step-card-8">
+              <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 1rem;">
+                <div>
+                  <h3>Step 8: Generated Project Starter</h3>
+                  <p style="font-size: 0.86rem; color: var(--text-secondary);">Browse files, copy individual templates, or download your complete project archive.</p>
+                </div>
+                <div style="display: flex; gap: 0.5rem;">
+                  <button class="btn btn-primary btn-sm" id="btn-export-zip">
+                    📦 Download Complete ZIP
+                  </button>
+                </div>
+              </div>
+
+              <!-- Multi-file Code Editor Panel -->
+              <div id="wizard-code-editor-container">
+                <!-- Rendered dynamically by CodePreviewer -->
+              </div>
+            </div>
+
+            <!-- Step Controls Footer -->
+            <div style="display: flex; align-items: center; justify-content: space-between; margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid var(--border-subtle);">
+              <button class="btn btn-secondary" id="btn-wizard-prev" style="visibility: hidden;">
+                ← Previous Step
+              </button>
+              <button class="btn btn-primary" id="btn-wizard-next">
+                Next Step →
+              </button>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. COMMAND BUILDER VIEW -->
+    <section id="view-commands" class="view-section">
+      <div class="container">
+        <div class="page-header">
+          <div>
+            <h1 class="page-title">
+              <span class="page-title-icon">⚡</span>
+              Command Builder
+            </h1>
+            <p class="page-desc">Design Discord slash commands and Telegram bot handlers with live syntax previews.</p>
+          </div>
+        </div>
+
+        <div class="sub-tabs-bar">
+          <button class="sub-tab-btn active" data-tab-target="tab-discord-commands">Discord Slash Commands</button>
+          <button class="sub-tab-btn" data-tab-target="tab-telegram-commands">Telegram Bot Commands</button>
+        </div>
+
+        <!-- Discord Tab -->
+        <div id="tab-discord-commands" class="sub-tab-content">
+          <div class="tool-workspace-grid">
+            <div class="card">
+              <h3>Slash Command Settings</h3>
+              <div class="form-group" style="margin-top: 1rem;">
+                <label class="form-label">Command Name</label>
+                <input type="text" id="cmd-d-name" class="form-input" value="userinfo" placeholder="e.g. ban, warn, stats">
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Description</label>
+                <input type="text" id="cmd-d-desc" class="form-input" value="Displays detailed user account and server member metadata">
+              </div>
+
+              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                <div class="form-group">
+                  <label class="form-label">Language / Framework</label>
+                  <select id="cmd-d-lang" class="form-select">
+                    <option value="javascript">JavaScript (discord.js v14)</option>
+                    <option value="typescript">TypeScript</option>
+                    <option value="python">Python (Disnake)</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Required Permission</label>
+                  <select id="cmd-d-perm" class="form-select">
+                    <option value="SendMessages">SendMessages (Public)</option>
+                    <option value="BanMembers">BanMembers</option>
+                    <option value="KickMembers">KickMembers</option>
+                    <option value="ModerateMembers">ModerateMembers (Timeout)</option>
+                    <option value="Administrator">Administrator</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-checkbox-label">
+                  <input type="checkbox" id="cmd-d-ephemeral" class="form-checkbox">
+                  Ephemeral Response (Visible only to command invoker)
+                </label>
+              </div>
+            </div>
+
+            <!-- Code Preview -->
+            <div class="card">
+              <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.75rem;">
+                <h3>Generated Command File</h3>
+                <button class="btn btn-secondary btn-sm" id="btn-copy-d-cmd">Copy Code</button>
+              </div>
+              <div style="background: #090e17; border: 1px solid var(--border-card); border-radius: var(--radius-md); padding: 1rem; overflow-x: auto; max-height: 440px;">
+                <pre class="editor-pre"><code id="d-cmd-code-preview"></code></pre>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Telegram Tab -->
+        <div id="tab-telegram-commands" class="sub-tab-content" style="display: none;">
+          <div class="tool-workspace-grid">
+            <div class="card">
+              <h3>Telegram Handler Settings</h3>
+              <div class="form-group" style="margin-top: 1rem;">
+                <label class="form-label">Command (e.g. /profile)</label>
+                <input type="text" id="cmd-tg-name" class="form-input" value="profile">
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Description</label>
+                <input type="text" id="cmd-tg-desc" class="form-input" value="Fetch Telegram user statistics and group rank">
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Framework</label>
+                <select id="cmd-tg-lang" class="form-select">
+                  <option value="python">aiogram 3.x (Python)</option>
+                  <option value="javascript">Telegraf (Node.js)</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-checkbox-label">
+                  <input type="checkbox" id="cmd-tg-admin" class="form-checkbox">
+                  Admin-Only Guard (Check group admin rights)
+                </label>
+              </div>
+            </div>
+
+            <div class="card">
+              <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.75rem;">
+                <h3>Generated Handler File</h3>
+                <button class="btn btn-secondary btn-sm" id="btn-copy-tg-cmd">Copy Code</button>
+              </div>
+              <div style="background: #090e17; border: 1px solid var(--border-card); border-radius: var(--radius-md); padding: 1rem; overflow-x: auto; max-height: 440px;">
+                <pre class="editor-pre"><code id="tg-cmd-code-preview"></code></pre>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 4. COMPONENTS VIEW (EMBEDS & BUTTONS & SELECT MENUS) -->
+    <section id="view-components" class="view-section">
+      <div class="container">
+        <div class="page-header">
+          <div>
+            <h1 class="page-title">
+              <span class="page-title-icon">🎨</span>
+              UI Components & Embed Designer
+            </h1>
+            <p class="page-desc">Design Discord embed messages, action row buttons, and select menus with real-time UI simulation.</p>
+          </div>
+        </div>
+
+        <div class="sub-tabs-bar">
+          <button class="sub-tab-btn active" data-tab-target="tab-embed-designer">Embed Designer</button>
+          <button class="sub-tab-btn" data-tab-target="tab-button-builder">Buttons & Select Menus</button>
+        </div>
+
+        <!-- Embed Designer Pane -->
+        <div id="tab-embed-designer" class="sub-tab-content">
+          <div class="tool-workspace-grid">
+            <div class="card" id="embed-form-container">
+              <!-- Rendered via JS -->
+            </div>
+
+            <!-- Live Simulator & Code -->
+            <div class="tool-preview-pane">
+              <div class="discord-preview-box">
+                <div style="font-size: 0.75rem; color: #949ba4; text-transform: uppercase; font-weight: 700; margin-bottom: 0.75rem;">Discord Live Message Simulator</div>
+                <div id="discord-embed-preview">
+                  <!-- Live render -->
+                </div>
+              </div>
+
+              <!-- Generated Code snippet -->
+              <div class="card">
+                <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.75rem;">
+                  <h3>discord.js v14 Snippet</h3>
+                  <button class="btn btn-secondary btn-sm" onclick="ClipboardUtil.copy(document.getElementById('embed-code-snippet').innerText, 'Embed code copied!')">Copy Code</button>
+                </div>
+                <div style="background: #090e17; border: 1px solid var(--border-card); border-radius: var(--radius-md); padding: 1rem; overflow-x: auto; max-height: 250px;">
+                  <pre class="editor-pre"><code id="embed-code-snippet"></code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Buttons & Select Menus Pane -->
+        <div id="tab-button-builder" class="sub-tab-content" style="display: none;">
+          <div class="tool-workspace-grid">
+            <div>
+              <div class="card" style="margin-bottom: 1.25rem;">
+                <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 1rem;">
+                  <h3>Action Row Buttons</h3>
+                  <button class="btn btn-secondary btn-sm" id="btn-add-action-btn">+ Add Button</button>
+                </div>
+                <div id="buttons-form-list">
+                  <!-- Injected via JS -->
+                </div>
+              </div>
+
+              <div class="card">
+                <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 1rem;">
+                  <h3>Dropdown Select Menu</h3>
+                  <button class="btn btn-secondary btn-sm" id="btn-add-select-opt">+ Add Option</button>
+                </div>
+                <div id="select-options-list">
+                  <!-- Injected via JS -->
+                </div>
+              </div>
+            </div>
+
+            <div class="tool-preview-pane">
+              <div class="discord-preview-box">
+                <div style="font-size: 0.75rem; color: #949ba4; text-transform: uppercase; font-weight: 700; margin-bottom: 0.75rem;">Discord Component Live Simulator</div>
+                <div id="discord-components-preview">
+                  <!-- Live render -->
+                </div>
+              </div>
+
+              <div class="card">
+                <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.75rem;">
+                  <h3>Generated Component Code</h3>
+                  <button class="btn btn-secondary btn-sm" onclick="ClipboardUtil.copy(document.getElementById('components-code-snippet').innerText, 'Component code copied!')">Copy</button>
+                </div>
+                <div style="background: #090e17; border: 1px solid var(--border-card); border-radius: var(--radius-md); padding: 1rem; overflow-x: auto; max-height: 300px;">
+                  <pre class="editor-pre"><code id="components-code-snippet"></code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 5. SYSTEMS BUILDER VIEW -->
+    <section id="view-systems" class="view-section">
+      <div class="container">
+        <div class="page-header">
+          <div>
+            <h1 class="page-title">
+              <span class="page-title-icon">🛡️</span>
+              Bot Systems Architect
+            </h1>
+            <p class="page-desc">Visually configure complete modular subsystems: Moderation, Support Tickets, Welcome Onboarding, and Audit Logs.</p>
+          </div>
+        </div>
+
+        <div class="sub-tabs-bar">
+          <button class="sub-tab-btn active" data-tab-target="sys-tab-mod">Moderation Suite</button>
+          <button class="sub-tab-btn" data-tab-target="sys-tab-tickets">Ticket System</button>
+          <button class="sub-tab-btn" data-tab-target="sys-tab-logging">Audit Logging</button>
+        </div>
+
+        <!-- Moderation Suite -->
+        <div id="sys-tab-mod" class="sub-tab-content">
+          <div class="tool-workspace-grid">
+            <div class="card">
+              <h3>Moderation System Rules</h3>
+              <div class="form-group" style="margin-top: 1rem;">
+                <label class="form-label">Mod Log Channel Name</label>
+                <input type="text" id="mod-cfg-log-chan" class="form-input" value="mod-logs">
+              </div>
+
+              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                <div class="form-group">
+                  <label class="form-label">Auto-Timeout on Warnings</label>
+                  <input type="number" id="mod-cfg-warn-mute" class="form-input" value="3">
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Auto-Ban on Warnings</label>
+                  <input type="number" id="mod-cfg-warn-ban" class="form-input" value="5">
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-checkbox-label">
+                  <input type="checkbox" id="mod-cfg-filter-invites" class="form-checkbox" checked>
+                  Auto-Delete Unauthorized Discord Invites
+                </label>
+              </div>
+
+              <div class="form-group">
+                <label class="form-checkbox-label">
+                  <input type="checkbox" id="mod-cfg-filter-spam" class="form-checkbox" checked>
+                  Spam & Fast-Message Rate Limiter
+                </label>
+              </div>
+
+              <div class="form-group">
+                <label class="form-checkbox-label">
+                  <input type="checkbox" id="mod-cfg-dm-user" class="form-checkbox" checked>
+                  Send DM Notification to User on Punish
+                </label>
+              </div>
+            </div>
+
+            <div class="card">
+              <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.75rem;">
+                <h3>Generated Moderation Module</h3>
+                <button class="btn btn-secondary btn-sm" onclick="ClipboardUtil.copy(document.getElementById('moderation-code-preview').innerText, 'Moderation module copied!')">Copy</button>
+              </div>
+              <div style="background: #090e17; border: 1px solid var(--border-card); border-radius: var(--radius-md); padding: 1rem; overflow-x: auto; max-height: 460px;">
+                <pre class="editor-pre"><code id="moderation-code-preview"></code></pre>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ticket System -->
+        <div id="sys-tab-tickets" class="sub-tab-content" style="display: none;">
+          <div class="tool-workspace-grid">
+            <div class="card">
+              <h3>Support Ticket Desk Configuration</h3>
+              <div class="form-group" style="margin-top: 1rem;">
+                <label class="form-label">Ticket Category Name</label>
+                <input type="text" id="ticket-cfg-cat" class="form-input" value="Tickets">
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Support Staff Role Name</label>
+                <input type="text" id="ticket-cfg-role" class="form-input" value="Support Staff">
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Panel Embed Title</label>
+                <input type="text" id="ticket-cfg-title" class="form-input" value="📩 Open a Support Ticket">
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Panel Description</label>
+                <textarea id="ticket-cfg-desc" class="form-textarea" rows="2">Click the button below to open a private ticket with our staff team.</textarea>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Channel Naming Pattern</label>
+                <input type="text" id="ticket-cfg-naming" class="form-input" value="ticket-{username}">
+              </div>
+            </div>
+
+            <div class="card">
+              <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.75rem;">
+                <h3>Generated Ticket Handler</h3>
+                <button class="btn btn-secondary btn-sm" onclick="ClipboardUtil.copy(document.getElementById('tickets-code-preview').innerText, 'Ticket handler copied!')">Copy</button>
+              </div>
+              <div style="background: #090e17; border: 1px solid var(--border-card); border-radius: var(--radius-md); padding: 1rem; overflow-x: auto; max-height: 460px;">
+                <pre class="editor-pre"><code id="tickets-code-preview"></code></pre>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Audit Logging -->
+        <div id="sys-tab-logging" class="sub-tab-content" style="display: none;">
+          <div class="tool-workspace-grid">
+            <div class="card">
+              <h3>Audit Logging Event Triggers</h3>
+              <p style="margin-bottom: 1.25rem;">Select events to track in your designated audit channel.</p>
+              
+              <div style="display: flex; flex-direction: column; gap: 0.75rem;">
+                <label class="form-checkbox-label">
+                  <input type="checkbox" id="log-evt-msg-del" class="form-checkbox" checked>
+                  Message Deletion (Shows content & channel)
+                </label>
+                <label class="form-checkbox-label">
+                  <input type="checkbox" id="log-evt-msg-edit" class="form-checkbox" checked>
+                  Message Edits (Shows before & after text)
+                </label>
+                <label class="form-checkbox-label">
+                  <input type="checkbox" id="log-evt-join" class="form-checkbox" checked>
+                  Member Join (Account creation age)
+                </label>
+                <label class="form-checkbox-label">
+                  <input type="checkbox" id="log-evt-leave" class="form-checkbox" checked>
+                  Member Leave / Kick
+                </label>
+                <label class="form-checkbox-label">
+                  <input type="checkbox" id="log-evt-role" class="form-checkbox" checked>
+                  Role & Permission Modifications
+                </label>
+                <label class="form-checkbox-label">
+                  <input type="checkbox" id="log-evt-voice" class="form-checkbox">
+                  Voice Channel Connect / Disconnect
+                </label>
+              </div>
+            </div>
+
+            <div class="card">
+              <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.75rem;">
+                <h3>Generated Logging Dispatcher</h3>
+                <button class="btn btn-secondary btn-sm" onclick="ClipboardUtil.copy(document.getElementById('logging-code-preview').innerText, 'Logging dispatcher copied!')">Copy</button>
+              </div>
+              <div style="background: #090e17; border: 1px solid var(--border-card); border-radius: var(--radius-md); padding: 1rem; overflow-x: auto; max-height: 460px;">
+                <pre class="editor-pre"><code id="logging-code-preview"></code></pre>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 6. TEMPLATES LIBRARY VIEW -->
+    <section id="view-templates" class="view-section">
+      <div class="container">
+        <div class="page-header">
+          <div>
+            <h1 class="page-title">
+              <span class="page-title-icon">📦</span>
+              Template Library
+            </h1>
+            <p class="page-desc">Pre-architected starter projects ready to customize or export in 1 click.</p>
+          </div>
+        </div>
+
+        <div class="sub-tabs-bar">
+          <button class="sub-tab-btn template-filter-btn active" data-filter="all">All Templates</button>
+          <button class="sub-tab-btn template-filter-btn" data-filter="discord">Discord Starters</button>
+          <button class="sub-tab-btn template-filter-btn" data-filter="telegram">Telegram Starters</button>
+        </div>
+
+        <div class="selection-grid" id="templates-grid" style="grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));">
+          <!-- Rendered via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. DEVELOPER TOOLS VIEW (PERMISSIONS, DATABASE, ENV) -->
+    <section id="view-tools" class="view-section">
+      <div class="container">
+        <div class="page-header">
+          <div>
+            <h1 class="page-title">
+              <span class="page-title-icon">🔑</span>
+              Developer Utilities
+            </h1>
+            <p class="page-desc">Permission calculators, database schema generators, and environment variable builders.</p>
+          </div>
+        </div>
+
+        <div class="sub-tabs-bar">
+          <button class="sub-tab-btn active" data-tab-target="tool-tab-perms">Permission Calculator</button>
+          <button class="sub-tab-btn" data-tab-target="tool-tab-db">Database Schemas</button>
+        </div>
+
+        <!-- Permissions Calculator -->
+        <div id="tool-tab-perms" class="sub-tab-content">
+          <div class="tool-workspace-grid">
+            <div class="card">
+              <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 1rem;">
+                <h3>Discord Permissions Checklist</h3>
+                <div style="display: flex; gap: 0.4rem;">
+                  <button class="btn btn-ghost btn-sm" id="btn-perm-select-all">Select All</button>
+                  <button class="btn btn-ghost btn-sm" id="btn-perm-clear-all">Clear</button>
+                </div>
+              </div>
+              <div id="discord-perm-checklist" style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; max-height: 440px; overflow-y: auto;">
+                <!-- Injected via JS -->
+              </div>
+            </div>
+
+            <div class="tool-preview-pane">
+              <div class="card">
+                <div class="form-group">
+                  <label class="form-label">Client / Application ID (Optional)</label>
+                  <input type="text" id="perm-client-id" class="form-input" placeholder="e.g. 123456789012345678">
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label">Calculated Permission Integer</label>
+                  <div style="font-family: var(--font-mono); font-size: 1.3rem; color: var(--primary); font-weight: 700;" id="perm-bitfield-val">
+                    2147518464
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label">OAuth2 Bot Invite URL</label>
+                  <div style="display: flex; gap: 0.5rem;">
+                    <input type="text" id="perm-invite-url" class="form-input" readonly>
+                    <button class="btn btn-secondary btn-sm" onclick="ClipboardUtil.copy(document.getElementById('perm-invite-url').value, 'Invite link copied!')">Copy</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card">
+                <h3>Permission Guard Middleware</h3>
+                <div style="background: #090e17; border: 1px solid var(--border-card); border-radius: var(--radius-md); padding: 1rem; overflow-x: auto; max-height: 220px; margin-top: 0.5rem;">
+                  <pre class="editor-pre"><code id="perm-code-snippet"></code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Database Schemas -->
+        <div id="tool-tab-db" class="sub-tab-content" style="display: none;">
+          <div class="tool-workspace-grid">
+            <div class="card">
+              <h3>Select Database Engine</h3>
+              <div style="display: flex; flex-direction: column; gap: 0.6rem; margin-top: 1rem;">
+                <button class="btn btn-secondary db-select-btn active" data-db="sqlite" style="justify-content: flex-start;">
+                  <span>🗃️</span> SQLite (better-sqlite3)
+                </button>
+                <button class="btn btn-secondary db-select-btn" data-db="postgres" style="justify-content: flex-start;">
+                  <span>🐘</span> PostgreSQL (pg)
+                </button>
+                <button class="btn btn-secondary db-select-btn" data-db="mongodb" style="justify-content: flex-start;">
+                  <span>🍃</span> MongoDB (Mongoose)
+                </button>
+              </div>
+            </div>
+
+            <div class="card">
+              <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.75rem;">
+                <h3>DDL Schema / Models</h3>
+                <button class="btn btn-secondary btn-sm" onclick="ClipboardUtil.copy(document.getElementById('database-schema-preview').innerText, 'Database schema copied!')">Copy</button>
+              </div>
+              <div style="background: #090e17; border: 1px solid var(--border-card); border-radius: var(--radius-md); padding: 1rem; overflow-x: auto; max-height: 440px;">
+                <pre class="editor-pre"><code id="database-schema-preview"></code></pre>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 8. DOCUMENTATION VIEW -->
+    <section id="view-docs" class="view-section">
+      <div class="container">
+        <div class="page-header">
+          <div>
+            <h1 class="page-title">
+              <span class="page-title-icon">📖</span>
+              Developer Documentation & Guides
+            </h1>
+            <p class="page-desc">Step-by-step instructions for Discord Developer Portal, Telegram BotFather, and deployment.</p>
+          </div>
+        </div>
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+          <div class="card">
+            <h3>🎮 Discord Bot Setup Guide</h3>
+            <ol style="padding-left: 1.25rem; color: var(--text-secondary); line-height: 1.8; margin-top: 0.75rem;">
+              <li>Go to the <a href="https://discord.com/developers/applications" target="_blank">Discord Developer Portal</a>.</li>
+              <li>Click <b>New Application</b> and give your bot a name.</li>
+              <li>Navigate to the <b>Bot</b> tab and click <b>Reset Token</b> to generate your bot token.</li>
+              <li>Enable <b>Privileged Gateway Intents</b> (Server Members & Message Content).</li>
+              <li>Insert your token into <code>.env</code> under <code>DISCORD_TOKEN</code>.</li>
+              <li>Run <code>npm run deploy</code> to register slash commands, then <code>npm run start</code>.</li>
+            </ol>
+          </div>
+
+          <div class="card">
+            <h3>✈️ Telegram Bot Setup Guide</h3>
+            <ol style="padding-left: 1.25rem; color: var(--text-secondary); line-height: 1.8; margin-top: 0.75rem;">
+              <li>Open Telegram and message <a href="https://t.me/BotFather" target="_blank">@BotFather</a>.</li>
+              <li>Send <code>/newbot</code> and follow prompts to name your bot.</li>
+              <li>Copy the HTTP API Token provided by BotFather.</li>
+              <li>Paste the token in your <code>.env</code> file under <code>BOT_TOKEN</code>.</li>
+              <li>Run <code>python bot.py</code> (aiogram) or <code>npm run start</code> (Telegraf).</li>
+            </ol>
+          </div>
+
+          <div class="card">
+            <h3>🚀 Production Deployment</h3>
+            <p style="color: var(--text-secondary); margin-top: 0.5rem; line-height: 1.6;">
+              Bots created with BotForge are self-contained and run on:
+            </p>
+            <ul style="padding-left: 1.25rem; color: var(--text-secondary); line-height: 1.8; margin-top: 0.5rem;">
+              <li><b>Railway / Render / Fly.io:</b> Connect your GitHub repository and set environment variables.</li>
+              <li><b>VPS (Ubuntu / Debian):</b> Use <code>pm2</code> (Node.js) or <code>systemd</code> (Python) for 24/7 background process management.</li>
+              <li><b>Docker:</b> Build minimal container images with lightweight base runtimes.</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>🔒 Security Best Practices</h3>
+            <ul style="padding-left: 1.25rem; color: var(--text-secondary); line-height: 1.8; margin-top: 0.75rem;">
+              <li>Never commit your actual <code>.env</code> file with real bot tokens to Git.</li>
+              <li>BotForge runs <b>100% locally in your browser</b> and never sends tokens to any server.</li>
+              <li>Use role hierarchies and permission bitfields to safeguard administrative commands.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==========================================
+       MODALS & OVERLAYS
+       ========================================== -->
+
+  <!-- Global Search Palette (Ctrl + K) -->
+  <div class="modal-overlay" id="search-modal">
+    <div class="modal-content search-modal-box">
+      <div class="search-input-wrap">
+        <span class="search-icon">🔍</span>
+        <input type="text" id="search-input" class="search-main-input" placeholder="Search tools, templates, commands, guides... (Esc to close)">
+      </div>
+      <div class="search-results-list" id="search-results">
+        <!-- Injected via JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Import Project JSON Modal -->
+  <div class="modal-overlay" id="import-config-modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>Import BotForge Configuration</h3>
+        <button class="btn btn-ghost btn-sm" id="btn-close-import-modal">✕</button>
+      </div>
+      <div class="modal-body">
+        <p style="font-size: 0.88rem; color: var(--text-secondary); margin-bottom: 0.75rem;">
+          Paste your exported BotForge JSON configuration below:
+        </p>
+        <textarea id="import-json-textarea" class="form-textarea" rows="8" placeholder='{ "name": "MyBot", "platform": "discord", ... }' style="font-family: var(--font-mono); font-size: 0.84rem;"></textarea>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary btn-sm" onclick="document.getElementById('import-config-modal').classList.remove('active')">Cancel</button>
+        <button class="btn btn-primary btn-sm" id="btn-submit-import">Import & Open Builder</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- AI Settings Modal -->
+  <div class="modal-overlay" id="ai-settings-modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <div style="display:flex; align-items:center; gap:0.5rem;">
+          <span style="font-size:1.25rem;">🤖</span>
+          <h3>إعدادات الذكاء الاصطناعي (AI Settings)</h3>
+        </div>
+        <button class="btn btn-ghost btn-sm" id="btn-close-ai-settings">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="form-group">
+          <label class="form-label">مزود الخدمة (AI Provider)</label>
+          <select id="ai-provider-select" class="form-select" style="font-weight:600; color:var(--primary);">
+            <option value="openai">OpenAI (GPT-4o, GPT-4o Mini, GPT-3.5)</option>
+            <option value="anthropic">Anthropic Claude (Claude 3.5 Sonnet, 3.5 Haiku, Opus) ⭐</option>
+            <option value="openrouter">OpenRouter (All Cloud Models - Claude, DeepSeek, GPT)</option>
+            <option value="custom">Custom Cloud / Local Endpoint (Ollama, LMStudio, Groq)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">مفتاح الذكاء الاصطناعي (API Key)</label>
+          <input type="password" id="ai-api-key-input" class="form-input" placeholder="sk-..." value="sk-ayTPE0QIbkYUh68eg8UyEGXS8NbRhwpopjnoZTqhFqkgqMGU">
+          <div class="form-hint">يتم حفظ المفتاح بأمان محلياً في متصفحك (LocalStorage) ولا يُرسل لأي خادم وسيط.</div>
+        </div>
+
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:1rem;">
+          <div class="form-group">
+            <label class="form-label">النموذج (Model)</label>
+            <select id="ai-model-select" class="form-select">
+              <option value="gpt-4o-mini">GPT-4o Mini (سريع وموصى به)</option>
+              <option value="gpt-4o">GPT-4o (أعلى ذكاء ودقة)</option>
+              <option value="gpt-3.5-turbo">GPT-3.5 Turbo</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label">API Base URL</label>
+            <input type="text" id="ai-base-url-input" class="form-input" value="https://api.openai.com/v1" placeholder="https://api.openai.com/v1">
+          </div>
+        </div>
+
+        <div style="background:rgba(168, 85, 247, 0.08); border:1px solid rgba(168, 85, 247, 0.25); border-radius:var(--radius-md); padding:0.85rem; font-size:0.82rem; color:var(--text-secondary); margin-top:0.5rem;">
+          💡 يدعم نماذج <b>Claude 3.5 Sonnet</b> و <b>Claude 3.5 Haiku</b> مباشرة أو عبر OpenRouter و OpenAI.
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-outline btn-sm" id="btn-test-ai-key">فحص المفتاح</button>
+        <button class="btn btn-secondary btn-sm" onclick="document.getElementById('ai-settings-modal').classList.remove('active')">إلغاء</button>
+        <button class="btn btn-primary btn-sm" id="btn-save-ai-settings">حفظ الإعدادات</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <footer class="app-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div style="display: flex; align-items: center; gap: 0.5rem;">
+            <img src="assets/logo.svg" alt="BotForge Logo" style="width: 24px; height: 24px;">
+            <span style="font-weight: 800; color: var(--text-primary);">BOTFORGE</span>
+          </div>
+          <p>A professional visual developer toolkit for designing and generating Discord and Telegram bot projects.</p>
+        </div>
+
+        <div class="footer-col">
+          <h5>Toolkit</h5>
+          <ul>
+            <li><a href="#ai">AI Bot Architect</a></li>
+            <li><a href="#builder">Project Builder</a></li>
+            <li><a href="#commands">Command Creator</a></li>
+            <li><a href="#components">Embed Designer</a></li>
+            <li><a href="#systems">Subsystems</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Starters</h5>
+          <ul>
+            <li><a href="#templates">Discord Moderation</a></li>
+            <li><a href="#templates">Ticket Desk</a></li>
+            <li><a href="#templates">Telegram Admin</a></li>
+            <li><a href="#templates">Minecraft Monitor</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Resources</h5>
+          <ul>
+            <li><a href="#docs">Documentation</a></li>
+            <li><a href="#tools">Permission Calculator</a></li>
+            <li><a href="#tools">Database Schemas</a></li>
+            <li><a href="https://github.com" target="_blank">GitHub Repository</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>"Design. Configure. Generate. Ship."</div>
+        <div>MIT License • Pure Client-Side Static Architecture</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================
+       SCRIPT LOADING
+       ========================================== -->
+  <script src="js/storage.js"></script>
+  <script src="js/clipboard.js"></script>
+  <script src="js/router.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/preview.js"></script>
+  <script src="js/export.js"></script>
+  <script src="js/generator.js"></script>
+  <script src="js/tools/discord.js"></script>
+  <script src="js/tools/telegram.js"></script>
+  <script src="js/tools/embeds.js"></script>
+  <script src="js/tools/buttons.js"></script>
+  <script src="js/tools/commands.js"></script>
+  <script src="js/tools/permissions.js"></script>
+  <script src="js/tools/moderation.js"></script>
+  <script src="js/tools/tickets.js"></script>
+  <script src="js/tools/logging.js"></script>
+  <script src="js/tools/database.js"></script>
+  <script src="js/templates.js"></script>
+  <script src="js/project.js"></script>
+  <script src="js/ai.js"></script>
+  <script src="js/app.js"></script>
+
+</body>
+</html>

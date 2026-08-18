@@ -1,0 +1,50 @@
+[
+  {
+    "id": "sqlite",
+    "name": "SQLite",
+    "type": "SQL (File-based)",
+    "badge": "Beginner Friendly",
+    "description": "Zero-configuration, serverless, single-file relational database. Ideal for single-server bots, development, and lightweight applications.",
+    "driverJs": "better-sqlite3",
+    "driverPy": "aiosqlite",
+    "recommendedFor": "Small-to-medium bots, easy local hosting, zero external services required.",
+    "envKey": "DATABASE_PATH=./data/bot.sqlite",
+    "tables": ["users", "guild_settings", "warnings", "tickets", "economy_balances"]
+  },
+  {
+    "id": "postgres",
+    "name": "PostgreSQL",
+    "type": "SQL (Enterprise)",
+    "badge": "High Performance",
+    "description": "Robust, high-throughput relational SQL database with connection pooling. Ideal for multi-guild scalable production bots.",
+    "driverJs": "pg / pg-promise",
+    "driverPy": "asyncpg",
+    "recommendedFor": "Production multi-shard bots, complex relational queries, cloud hosting (Supabase, Railway, Neon).",
+    "envKey": "DATABASE_URL=postgresql://postgres:password@localhost:5432/botforge",
+    "tables": ["users", "guild_settings", "warnings", "tickets", "audit_logs"]
+  },
+  {
+    "id": "mongodb",
+    "name": "MongoDB (Mongoose)",
+    "type": "NoSQL (Document)",
+    "badge": "Flexible Schema",
+    "description": "JSON-like document store offering flexible dynamic schemas. Fast prototyping for nested user and server data.",
+    "driverJs": "mongoose",
+    "driverPy": "motor",
+    "recommendedFor": "Complex nested configurations, dynamic guild preferences, Atlas free tier hosting.",
+    "envKey": "MONGO_URI=mongodb+srv://user:pass@cluster.mongodb.net/botforge",
+    "tables": ["GuildConfig", "UserStats", "TicketCase", "WarnRecord"]
+  },
+  {
+    "id": "json",
+    "name": "JSON File Store",
+    "type": "Local Flat File",
+    "badge": "Quick Prototyping",
+    "description": "Simple JSON flat file storage with atomic writes. Perfect for rapid prototyping and minimalist utilities.",
+    "driverJs": "fs / lowdb",
+    "driverPy": "json / aiofiles",
+    "recommendedFor": "Testing, tutorials, simple key-value config with zero dependencies.",
+    "envKey": "DATA_DIR=./data",
+    "tables": ["settings.json", "warnings.json"]
+  }
+]

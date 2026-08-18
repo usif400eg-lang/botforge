@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <defs>
+    <linearGradient id="forgeGrad" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <linearGradient id="glowGrad" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+  <!-- Background glow -->
+  <rect x="2" y="2" width="44" height="44" rx="12" fill="#0f172a" stroke="url(#forgeGrad)" stroke-width="1.5"/>
+  
+  <!-- Anvil / Forge Horn base -->
+  <path d="M12 34H36M16 34V30C16 28 18 26 21 26H27C30 26 32 28 32 30V34" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
+  
+  <!-- Bot / Terminal Crown -->
+  <rect x="14" y="12" width="20" height="14" rx="4" fill="#1e293b" stroke="url(#forgeGrad)" stroke-width="2"/>
+  
+  <!-- Bot Eyes / Code Terminal Symbols -->
+  <path d="M18 19L20 21L18 23" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="28" cy="20" r="2" fill="#a855f7"/>
+  
+  <!-- Antenna / Spark -->
+  <path d="M24 8V12" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="24" cy="7" r="1.5" fill="#38bdf8"/>
+  
+  <!-- Spark particles -->
+  <path d="M38 14L40 16M38 18L40 16" stroke="#e0e7ff" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="9" cy="18" r="1" fill="#38bdf8"/>
+</svg>
